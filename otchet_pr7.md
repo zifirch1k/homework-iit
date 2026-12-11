@@ -71,10 +71,11 @@ Git был установлен на компьютер
 
 Репозиторий GitHub:
 
-
+https://github.com/zifirch1k/homework-iit
 
 Опубликованный сайт:
 
+https://zifirch1k.github.io/homework-iit/
 
 
 
